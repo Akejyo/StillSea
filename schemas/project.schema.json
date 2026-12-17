@@ -1,0 +1,423 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "occurrence_edits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "track": {
+            "type": "string",
+            "minLength": 1
+          },
+          "aurora_factor": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "edge_seconds": {
+            "type": "number",
+            "minimum": 0.001,
+            "maximum": 86400
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "track",
+          "aurora_factor"
+        ]
+      }
+    },
+    "version": {
+      "const": 2
+    },
+    "assets": {
+      "type": "object",
+      "properties": {
+        "pack": {
+          "enum": [
+            "standard",
+            "astronomical"
+          ]
+        },
+        "version": {
+          "enum": [
+            "1"
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "required": []
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "artist": {
+      "type": "string"
+    },
+    "subtitle": {
+      "type": "string"
+    },
+    "ending": {
+      "type": "string"
+    },
+    "translation": {
+      "type": "string"
+    },
+    "playlist_page": {
+      "type": "boolean"
+    },
+    "playlist": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "\\.[jJ][sS][oO][nN]$"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "m4a_timing": {
+              "enum": [
+                "decoded",
+                "packet"
+              ]
+            },
+            "tracks": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "file": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "title": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "artist": {
+                    "type": "string"
+                  },
+                  "album": {
+                    "type": "string"
+                  },
+                  "cover": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "gain_db": {
+                    "type": "number",
+                    "minimum": -120,
+                    "maximum": 24
+                  },
+                  "style": {
+                    "enum": [
+                      "deep-night",
+                      "emerald-aurora",
+                      "dawn",
+                      "daylight",
+                      "twilight"
+                    ]
+                  },
+                  "gap": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 86400
+                  },
+                  "fade_in": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 86400
+                  },
+                  "fade_out": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 86400
+                  }
+                },
+                "additionalProperties": false,
+                "required": [
+                  "file"
+                ]
+              },
+              "minItems": 1
+            },
+            "directory": {
+              "type": "string",
+              "minLength": 1
+            },
+            "trim_db": {
+              "type": "number",
+              "minimum": -120,
+              "maximum": 24
+            },
+            "transition": {
+              "type": "number",
+              "minimum": 0.001,
+              "maximum": 86400
+            },
+            "style": {
+              "enum": [
+                "deep-night",
+                "emerald-aurora",
+                "dawn",
+                "daylight",
+                "twilight"
+              ]
+            },
+            "gap": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 86400
+            },
+            "fade_in": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 86400
+            },
+            "fade_out": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 86400
+            }
+          },
+          "additionalProperties": false,
+          "required": [],
+          "oneOf": [
+            {
+              "required": [
+                "tracks"
+              ]
+            },
+            {
+              "required": [
+                "directory"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "typography": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "\\.[jJ][sS][oO][nN]$"
+        },
+        {
+          "type": "boolean"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "enabled": {
+              "type": "boolean"
+            },
+            "playlist_page": {
+              "type": "boolean"
+            },
+            "credit": {
+              "type": "string"
+            },
+            "subtitle": {
+              "type": "string"
+            },
+            "ending": {
+              "type": "string"
+            },
+            "translation": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false,
+          "required": []
+        }
+      ]
+    },
+    "output": {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "\\.[jJ][sS][oO][nN]$"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "profile": {
+              "enum": [
+                "preview",
+                "final"
+              ]
+            },
+            "segment_seconds": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 3600
+            }
+          },
+          "additionalProperties": false,
+          "required": []
+        }
+      ]
+    },
+    "textures": {
+      "type": "object",
+      "properties": {
+        "moon": {
+          "type": "string",
+          "minLength": 1
+        },
+        "stars": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false,
+      "required": []
+    },
+    "scene": {
+      "$ref": "scene.schema.json"
+    },
+    "direction": {
+      "$ref": "direction.schema.json"
+    },
+    "music_response": {
+      "$ref": "music-response.schema.json"
+    },
+    "m4a_timing": {
+      "enum": [
+        "decoded",
+        "packet"
+      ]
+    },
+    "tracks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "file": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "artist": {
+            "type": "string"
+          },
+          "album": {
+            "type": "string"
+          },
+          "cover": {
+            "type": "string",
+            "minLength": 1
+          },
+          "gain_db": {
+            "type": "number",
+            "minimum": -120,
+            "maximum": 24
+          },
+          "style": {
+            "enum": [
+              "deep-night",
+              "emerald-aurora",
+              "dawn",
+              "daylight",
+              "twilight"
+            ]
+          },
+          "gap": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 86400
+          },
+          "fade_in": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 86400
+          },
+          "fade_out": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 86400
+          }
+        },
+        "additionalProperties": false,
+        "required": [
+          "file"
+        ]
+      },
+      "minItems": 1
+    },
+    "directory": {
+      "type": "string",
+      "minLength": 1
+    },
+    "trim_db": {
+      "type": "number",
+      "minimum": -120,
+      "maximum": 24
+    },
+    "transition": {
+      "type": "number",
+      "minimum": 0.001,
+      "maximum": 86400
+    },
+    "style": {
+      "enum": [
+        "deep-night",
+        "emerald-aurora",
+        "dawn",
+        "daylight",
+        "twilight"
+      ]
+    },
+    "gap": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 86400
+    },
+    "fade_in": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 86400
+    },
+    "fade_out": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 86400
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "version"
+  ],
+  "oneOf": [
+    {
+      "required": [
+        "tracks"
+      ]
+    },
+    {
+      "required": [
+        "directory"
+      ]
+    },
+    {
+      "required": [
+        "playlist"
+      ]
+    }
+  ]
+}

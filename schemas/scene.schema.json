@@ -1,0 +1,667 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "anyOf": [
+    {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "\\.[jJ][sS][oO][nN]$"
+        },
+        {
+          "enum": [
+            "before-sunrise",
+            "deep-space",
+            "emerald-aurora",
+            "moonlit-sea",
+            "silver-dream",
+            "still-night"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "preset": {
+          "enum": [
+            "before-sunrise",
+            "deep-space",
+            "emerald-aurora",
+            "moonlit-sea",
+            "silver-dream",
+            "still-night"
+          ]
+        },
+        "textures": {
+          "type": "object",
+          "properties": {
+            "moon": {
+              "type": "string",
+              "minLength": 1
+            },
+            "stars": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "additionalProperties": false,
+          "required": []
+        },
+        "sky": {
+          "type": "object",
+          "properties": {
+            "color": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 2
+                  },
+                  "minItems": 3,
+                  "maxItems": 3
+                }
+              ],
+              "default": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "description": "Linear multiplier for sky color"
+            },
+            "zenith": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 2
+                  },
+                  "minItems": 3,
+                  "maxItems": 3
+                }
+              ],
+              "default": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "description": "Linear multiplier for sky zenith"
+            },
+            "horizon": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 2
+                  },
+                  "minItems": 3,
+                  "maxItems": 3
+                }
+              ],
+              "default": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "description": "Linear multiplier for sky horizon"
+            },
+            "nebula_tint": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 2
+                  },
+                  "minItems": 3,
+                  "maxItems": 3
+                }
+              ],
+              "default": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "description": "Linear multiplier for sky nebula_tint"
+            },
+            "brightness": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 4,
+              "default": 1,
+              "description": "Control sky brightness"
+            },
+            "stars": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 5,
+              "default": 1,
+              "description": "Control sky stars"
+            },
+            "nebula": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 6,
+              "default": 1,
+              "description": "Diffuse star atlas gain"
+            }
+          },
+          "additionalProperties": false,
+          "required": []
+        },
+        "aurora": {
+          "type": "object",
+          "properties": {
+            "color": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 2
+                  },
+                  "minItems": 3,
+                  "maxItems": 3
+                }
+              ],
+              "default": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "description": "Linear multiplier for aurora color"
+            },
+            "intensity": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2.4,
+              "default": 1,
+              "description": "Control aurora intensity"
+            },
+            "coverage": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1.3,
+              "default": 1,
+              "description": "Control aurora coverage"
+            },
+            "offset": {
+              "type": "number",
+              "minimum": -0.75,
+              "maximum": 0.75,
+              "default": 0,
+              "description": "Arc translation"
+            },
+            "orientation": {
+              "type": "number",
+              "minimum": -180,
+              "maximum": 180,
+              "default": 0,
+              "description": "Arc rotation"
+            },
+            "curvature": {
+              "type": "number",
+              "minimum": -0.45,
+              "maximum": 0.45,
+              "default": 0,
+              "description": "Arc bend"
+            },
+            "width": {
+              "type": "number",
+              "minimum": 0.48,
+              "maximum": 1.8,
+              "default": 1,
+              "description": "Ribbon thickness"
+            },
+            "distance": {
+              "type": "number",
+              "minimum": 0.58,
+              "maximum": 1.8,
+              "default": 1,
+              "description": "Scale from eye"
+            },
+            "spread": {
+              "type": "number",
+              "minimum": 0.52,
+              "maximum": 1.8,
+              "default": 1,
+              "description": "Layer separation"
+            },
+            "fold_scale": {
+              "type": "number",
+              "minimum": 0.45,
+              "maximum": 2,
+              "default": 1,
+              "description": "Fold spacing"
+            },
+            "fold_strength": {
+              "type": "number",
+              "minimum": 0.1,
+              "maximum": 2,
+              "default": 1,
+              "description": "Fold depth"
+            },
+            "branches": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1.8,
+              "default": 1,
+              "description": "Secondary branches"
+            },
+            "fragmentation": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "default": 0.22,
+              "description": "Discontinuity"
+            },
+            "aperture": {
+              "type": "number",
+              "minimum": 0.2,
+              "maximum": 1,
+              "default": 1,
+              "description": "Local opening"
+            },
+            "activity": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2,
+              "default": 1,
+              "description": "Internal displacement"
+            },
+            "curl": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1,
+              "default": 0,
+              "description": "Local twist"
+            },
+            "withdrawal": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "default": 0,
+              "description": "Erosion and retreat"
+            },
+            "flow_speed": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2,
+              "default": 1,
+              "description": "Integrated material flow"
+            },
+            "drift_speed": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 3,
+              "default": 1,
+              "description": "Integrated slow drift"
+            }
+          },
+          "additionalProperties": false,
+          "required": []
+        },
+        "ocean": {
+          "type": "object",
+          "properties": {
+            "color": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 2
+                  },
+                  "minItems": 3,
+                  "maxItems": 3
+                }
+              ],
+              "default": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "description": "Linear multiplier for ocean color"
+            },
+            "roughness": {
+              "type": "number",
+              "minimum": 0.1,
+              "maximum": 2,
+              "default": 1,
+              "description": "Control ocean roughness"
+            },
+            "wave_strength": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2,
+              "default": 1,
+              "description": "Natural wave amplitude"
+            },
+            "wave_speed": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2,
+              "default": 1,
+              "description": "Integrated sea clock"
+            },
+            "reflection_strength": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2,
+              "default": 1,
+              "description": "Near reflection gain"
+            },
+            "disturbance": {
+              "type": "number",
+              "minimum": 0.1,
+              "maximum": 2,
+              "default": 1,
+              "description": "Reflection normal slope"
+            },
+            "glints": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2,
+              "default": 1,
+              "description": "Bright reflection gain"
+            },
+            "moon_reflection": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2,
+              "default": 1,
+              "description": "Lunar reflection multiplier"
+            },
+            "aurora_reflection": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2,
+              "default": 1,
+              "description": "Polar reflection multiplier"
+            },
+            "music": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2,
+              "default": 1,
+              "description": "Swell event response"
+            }
+          },
+          "additionalProperties": false,
+          "required": []
+        },
+        "moon": {
+          "type": "object",
+          "properties": {
+            "tint": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 2
+                  },
+                  "minItems": 3,
+                  "maxItems": 3
+                }
+              ],
+              "default": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "description": "Linear multiplier for moon tint"
+            },
+            "visibility": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "default": 1,
+              "description": "Control moon visibility"
+            },
+            "contrast": {
+              "type": "number",
+              "minimum": 0.4,
+              "maximum": 1.7,
+              "default": 1,
+              "description": "Control moon contrast"
+            },
+            "brightness": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 3,
+              "default": 1,
+              "description": "Surface light"
+            },
+            "scale": {
+              "type": "number",
+              "minimum": 0.4,
+              "maximum": 1.36,
+              "default": 1,
+              "description": "Radius relative to distance"
+            },
+            "azimuth": {
+              "type": "number",
+              "minimum": -65,
+              "maximum": 65,
+              "default": 11.57,
+              "description": "Horizontal bearing"
+            },
+            "elevation": {
+              "type": "number",
+              "minimum": -28,
+              "maximum": 48,
+              "default": 0,
+              "description": "Latitude of disk center"
+            },
+            "phase": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1,
+              "default": -0.26,
+              "description": "Light vector depth"
+            },
+            "edge": {
+              "type": "number",
+              "minimum": 0.2,
+              "maximum": 3,
+              "default": 1,
+              "description": "Atmospheric limb softness"
+            }
+          },
+          "additionalProperties": false,
+          "required": []
+        },
+        "atmosphere": {
+          "type": "object",
+          "properties": {
+            "warmth": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "^#[a-fA-F0-9]{6}$"
+                },
+                {
+                  "type": "array",
+                  "items": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 2
+                  },
+                  "minItems": 3,
+                  "maxItems": 3
+                }
+              ],
+              "default": [
+                1,
+                0.465,
+                0.185
+              ],
+              "description": "Linear multiplier for atmosphere warmth"
+            },
+            "density": {
+              "type": "number",
+              "minimum": 0.1,
+              "maximum": 2.2,
+              "default": 1,
+              "description": "Control atmosphere density"
+            },
+            "dawn": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "default": 0,
+              "description": "Control atmosphere dawn"
+            },
+            "sunrise": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1,
+              "default": 0,
+              "description": "Control atmosphere sunrise"
+            },
+            "low": {
+              "type": "number",
+              "minimum": 0.15,
+              "maximum": 2.5,
+              "default": 1,
+              "description": "Low ray extinction"
+            },
+            "high": {
+              "type": "number",
+              "minimum": 0.15,
+              "maximum": 2.5,
+              "default": 1,
+              "description": "Upper optical depth"
+            },
+            "scattering": {
+              "type": "number",
+              "minimum": 0.2,
+              "maximum": 3,
+              "default": 1,
+              "description": "Airlight gain"
+            },
+            "fog": {
+              "type": "number",
+              "minimum": 0.1,
+              "maximum": 3,
+              "default": 1,
+              "description": "Marine extinction"
+            }
+          },
+          "additionalProperties": false,
+          "required": []
+        },
+        "camera": {
+          "type": "object",
+          "properties": {
+            "height": {
+              "type": "number",
+              "minimum": 0.5,
+              "maximum": 2.6,
+              "default": 1.1,
+              "description": "Eye height"
+            },
+            "pitch": {
+              "type": "number",
+              "minimum": -12,
+              "maximum": 28,
+              "default": 8,
+              "description": "Positive looks upward"
+            },
+            "fov": {
+              "type": "number",
+              "minimum": 55,
+              "maximum": 112,
+              "default": 90,
+              "description": "Horizontal field of view"
+            }
+          },
+          "additionalProperties": false,
+          "required": []
+        },
+        "post": {
+          "type": "object",
+          "properties": {
+            "exposure": {
+              "type": "number",
+              "minimum": -3,
+              "maximum": 3,
+              "default": 0,
+              "description": "Background exposure before display transfer"
+            },
+            "contrast": {
+              "type": "number",
+              "minimum": 0.65,
+              "maximum": 1.5,
+              "default": 1,
+              "description": "Tone exponent"
+            },
+            "saturation": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 2,
+              "default": 1,
+              "description": "Display chroma"
+            },
+            "highlights": {
+              "type": "number",
+              "minimum": 0.45,
+              "maximum": 1.75,
+              "default": 1,
+              "description": "Highlight gain"
+            },
+            "temperature": {
+              "type": "number",
+              "minimum": -1,
+              "maximum": 1,
+              "default": 0,
+              "description": "Warm versus cool balance"
+            }
+          },
+          "additionalProperties": false,
+          "required": []
+        }
+      },
+      "additionalProperties": false,
+      "required": []
+    }
+  ]
+}

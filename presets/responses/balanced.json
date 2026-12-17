@@ -1,0 +1,29 @@
+{
+  "strength": 0.66,
+  "mappings": [
+    {
+      "source": "bass",
+      "target": "ocean.reflection_strength",
+      "amount": 0.42,
+      "lookahead": 0.12,
+      "attack": 0.14,
+      "release": 1.25
+    },
+    {
+      "source": "long_energy",
+      "target": "aurora.intensity",
+      "amount": 0.27,
+      "mode": "multiply",
+      "lookahead": 3,
+      "attack": 3,
+      "release": 6.2
+    },
+    {
+      "source": "flux",
+      "target": "ocean.glints",
+      "amount": 0.35,
+      "attack": 0.08,
+      "release": 0.95
+    }
+  ]
+}

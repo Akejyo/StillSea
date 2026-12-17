@@ -1,0 +1,134 @@
+{
+  "deep-night": {
+    "SkyBrightness": 0.83,
+    "SkyColor": [
+      0.93,
+      0.92,
+      1.48
+    ],
+    "StarIntensity": 0.71,
+    "MoonVisibility": 0.8,
+    "MoonContrast": 1.14,
+    "AtmosphereDensity": 1.26,
+    "AuroraIntensity": 0.42,
+    "AuroraCoverage": 0.71,
+    "AuroraColor": [
+      0.88,
+      0.66,
+      1.57
+    ],
+    "OceanColor": [
+      0.81,
+      0.85,
+      1.38
+    ],
+    "OceanRoughness": 1.2,
+    "DawnProgress": 0
+  },
+  "emerald-aurora": {
+    "SkyBrightness": 1,
+    "SkyColor": [
+      1,
+      1,
+      1
+    ],
+    "StarIntensity": 1,
+    "MoonVisibility": 1,
+    "MoonContrast": 1,
+    "AtmosphereDensity": 1,
+    "AuroraIntensity": 1,
+    "AuroraCoverage": 1,
+    "AuroraColor": [
+      1,
+      1,
+      1
+    ],
+    "OceanColor": [
+      1,
+      1,
+      1
+    ],
+    "OceanRoughness": 1,
+    "DawnProgress": 0
+  },
+  "dawn": {
+    "SkyBrightness": 2.75,
+    "SkyColor": [
+      1.68,
+      1.21,
+      1.12
+    ],
+    "StarIntensity": 0.16,
+    "MoonVisibility": 0.47,
+    "MoonContrast": 0.78,
+    "AtmosphereDensity": 1.47,
+    "AuroraIntensity": 0.19,
+    "AuroraCoverage": 0.47,
+    "AuroraColor": [
+      1.68,
+      0.9,
+      1.25
+    ],
+    "OceanColor": [
+      1.29,
+      1.08,
+      1.04
+    ],
+    "OceanRoughness": 0.88,
+    "DawnProgress": 0.48,
+    "Sunrise": 0.84
+  },
+  "daylight": {
+    "SkyBrightness": 3.58,
+    "SkyColor": [
+      1.4,
+      1.41,
+      1.2
+    ],
+    "StarIntensity": 0.045,
+    "MoonVisibility": 0.22,
+    "MoonContrast": 0.71,
+    "AtmosphereDensity": 1.64,
+    "AuroraIntensity": 0.045,
+    "AuroraCoverage": 0.35,
+    "AuroraColor": [
+      1.32,
+      1,
+      1.22
+    ],
+    "OceanColor": [
+      1.13,
+      1.15,
+      1.14
+    ],
+    "OceanRoughness": 0.68,
+    "DawnProgress": 0.78,
+    "Sunrise": 1.0
+  },
+  "twilight": {
+    "SkyBrightness": 2.2,
+    "SkyColor": [
+      0.69,
+      1.03,
+      1.86
+    ],
+    "StarIntensity": 0.22,
+    "MoonVisibility": 0.52,
+    "MoonContrast": 0.8,
+    "AtmosphereDensity": 1.35,
+    "AuroraIntensity": 0.045,
+    "AuroraCoverage": 0.45,
+    "AuroraColor": [
+      1.37,
+      0.85,
+      1.55
+    ],
+    "OceanColor": [
+      0.77,
+      1,
+      1.39
+    ],
+    "OceanRoughness": 0.73,
+    "DawnProgress": 0.095
+  }
+}

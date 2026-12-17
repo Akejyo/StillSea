@@ -1,0 +1,137 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "anyOf": [
+    {
+      "anyOf": [
+        {
+          "type": "string",
+          "pattern": "\\.[jJ][sS][oO][nN]$"
+        },
+        {
+          "enum": [
+            "balanced",
+            "expressive",
+            "off",
+            "subtle"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "object",
+      "properties": {
+        "preset": {
+          "enum": [
+            "balanced",
+            "expressive",
+            "off",
+            "subtle"
+          ]
+        },
+        "enabled": {
+          "type": "boolean"
+        },
+        "strength": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 2
+        },
+        "mappings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source": {
+                "enum": [
+                  "rms",
+                  "sub",
+                  "bass",
+                  "mid",
+                  "high",
+                  "flux",
+                  "short_energy",
+                  "long_energy",
+                  "onsets",
+                  "melody",
+                  "timbre",
+                  "galaxy"
+                ]
+              },
+              "target": {
+                "enum": [
+                  "sky.brightness",
+                  "sky.stars",
+                  "aurora.intensity",
+                  "aurora.coverage",
+                  "ocean.roughness",
+                  "sky.nebula",
+                  "aurora.width",
+                  "aurora.fold_strength",
+                  "aurora.fragmentation",
+                  "aurora.activity",
+                  "ocean.wave_strength",
+                  "ocean.reflection_strength",
+                  "ocean.disturbance",
+                  "ocean.glints",
+                  "post.exposure",
+                  "post.saturation"
+                ]
+              },
+              "enabled": {
+                "type": "boolean"
+              },
+              "mode": {
+                "enum": [
+                  "add",
+                  "multiply"
+                ]
+              },
+              "amount": {
+                "type": "number",
+                "minimum": -4,
+                "maximum": 4
+              },
+              "threshold": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "attack": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 60
+              },
+              "release": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 120
+              },
+              "lookahead": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 60
+              },
+              "min": {
+                "type": "number",
+                "minimum": -4,
+                "maximum": 5
+              },
+              "max": {
+                "type": "number",
+                "minimum": -4,
+                "maximum": 5
+              }
+            },
+            "additionalProperties": false,
+            "required": [
+              "source",
+              "target"
+            ]
+          }
+        }
+      },
+      "additionalProperties": false,
+      "required": []
+    }
+  ]
+}

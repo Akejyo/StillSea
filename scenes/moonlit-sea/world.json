@@ -1,0 +1,286 @@
+{
+  "defaults": {
+    "SkyBrightness": 1,
+    "SkyColor": [
+      1,
+      1,
+      1
+    ],
+    "StarIntensity": 1,
+    "MoonVisibility": 1,
+    "MoonContrast": 1,
+    "AtmosphereDensity": 1,
+    "AuroraIntensity": 1,
+    "AuroraCoverage": 1,
+    "AuroraColor": [
+      1,
+      1,
+      1
+    ],
+    "OceanColor": [
+      1,
+      1,
+      1
+    ],
+    "OceanRoughness": 1,
+    "DawnProgress": 0,
+    "Sunrise": 0
+  },
+  "styles": {
+    "01": {
+      "SkyBrightness": 2.2,
+      "SkyColor": [
+        0.69,
+        1.03,
+        1.86
+      ],
+      "StarIntensity": 0.22,
+      "MoonVisibility": 0.52,
+      "MoonContrast": 0.8,
+      "AtmosphereDensity": 1.35,
+      "AuroraIntensity": 0.045,
+      "AuroraCoverage": 0.45,
+      "AuroraColor": [
+        1.37,
+        0.85,
+        1.55
+      ],
+      "OceanColor": [
+        0.77,
+        1,
+        1.39
+      ],
+      "OceanRoughness": 0.73,
+      "DawnProgress": 0.095
+    },
+    "02": {
+      "SkyBrightness": 1.45,
+      "SkyColor": [
+        0.82,
+        1,
+        1.65
+      ],
+      "StarIntensity": 0.74,
+      "MoonVisibility": 0.76,
+      "MoonContrast": 0.94,
+      "AtmosphereDensity": 1.14,
+      "AuroraIntensity": 0.34,
+      "AuroraCoverage": 0.65,
+      "AuroraColor": [
+        0.85,
+        1.02,
+        1.45
+      ],
+      "OceanColor": [
+        0.77,
+        1,
+        1.35
+      ],
+      "OceanRoughness": 0.86,
+      "DawnProgress": 0.045
+    },
+    "03": {
+      "SkyBrightness": 1.09,
+      "SkyColor": [
+        0.88,
+        1,
+        1.23
+      ],
+      "StarIntensity": 1.04,
+      "MoonVisibility": 0.93,
+      "MoonContrast": 0.97,
+      "AtmosphereDensity": 1.04,
+      "AuroraIntensity": 0.71,
+      "AuroraCoverage": 0.83,
+      "AuroraColor": [
+        0.76,
+        1.05,
+        1.24
+      ],
+      "OceanColor": [
+        0.81,
+        1,
+        1.18
+      ],
+      "OceanRoughness": 0.82,
+      "DawnProgress": 0
+    },
+    "04": {
+      "SkyBrightness": 1.21,
+      "SkyColor": [
+        1.47,
+        0.83,
+        1.47
+      ],
+      "StarIntensity": 1.06,
+      "MoonVisibility": 0.96,
+      "MoonContrast": 1.04,
+      "AtmosphereDensity": 0.99,
+      "AuroraIntensity": 0.92,
+      "AuroraCoverage": 1,
+      "AuroraColor": [
+        1.9,
+        0.72,
+        1.42
+      ],
+      "OceanColor": [
+        1.42,
+        0.81,
+        1.32
+      ],
+      "OceanRoughness": 1.12,
+      "DawnProgress": 0
+    },
+    "05": {
+      "SkyBrightness": 1,
+      "SkyColor": [
+        1,
+        1,
+        1
+      ],
+      "StarIntensity": 1,
+      "MoonVisibility": 1,
+      "MoonContrast": 1,
+      "AtmosphereDensity": 1,
+      "AuroraIntensity": 1,
+      "AuroraCoverage": 1,
+      "AuroraColor": [
+        1,
+        1,
+        1
+      ],
+      "OceanColor": [
+        1,
+        1,
+        1
+      ],
+      "OceanRoughness": 1,
+      "DawnProgress": 0
+    },
+    "06": {
+      "SkyBrightness": 0.83,
+      "SkyColor": [
+        0.93,
+        0.92,
+        1.48
+      ],
+      "StarIntensity": 0.71,
+      "MoonVisibility": 0.8,
+      "MoonContrast": 1.14,
+      "AtmosphereDensity": 1.26,
+      "AuroraIntensity": 0.42,
+      "AuroraCoverage": 0.71,
+      "AuroraColor": [
+        0.88,
+        0.66,
+        1.57
+      ],
+      "OceanColor": [
+        0.81,
+        0.85,
+        1.38
+      ],
+      "OceanRoughness": 1.2,
+      "DawnProgress": 0
+    },
+    "07": {
+      "SkyBrightness": 2.75,
+      "SkyColor": [
+        1.68,
+        1.21,
+        1.12
+      ],
+      "StarIntensity": 0.16,
+      "MoonVisibility": 0.47,
+      "MoonContrast": 0.78,
+      "AtmosphereDensity": 1.47,
+      "AuroraIntensity": 0.19,
+      "AuroraCoverage": 0.47,
+      "AuroraColor": [
+        1.68,
+        0.9,
+        1.25
+      ],
+      "OceanColor": [
+        1.29,
+        1.08,
+        1.04
+      ],
+      "OceanRoughness": 0.88,
+      "DawnProgress": 0.48,
+      "Sunrise": 0.84
+    },
+    "08": {
+      "SkyBrightness": 3.58,
+      "SkyColor": [
+        1.4,
+        1.41,
+        1.2
+      ],
+      "StarIntensity": 0.045,
+      "MoonVisibility": 0.22,
+      "MoonContrast": 0.71,
+      "AtmosphereDensity": 1.64,
+      "AuroraIntensity": 0.045,
+      "AuroraCoverage": 0.35,
+      "AuroraColor": [
+        1.32,
+        1,
+        1.22
+      ],
+      "OceanColor": [
+        1.13,
+        1.15,
+        1.14
+      ],
+      "OceanRoughness": 0.68,
+      "DawnProgress": 0.78,
+      "Sunrise": 1.0
+    }
+  },
+  "keys": [
+    {
+      "at": 0,
+      "values": {
+        "DawnProgress": 0.195,
+        "SkyBrightness": 3.1,
+        "AuroraIntensity": 0,
+        "StarIntensity": 0.12
+      },
+      "style": "01",
+      "curve": "smooth"
+    },
+    {
+      "at": {
+        "song": "01",
+        "fraction": 0.28
+      },
+      "style": "01",
+      "curve": "smooth"
+    },
+    {
+      "at": {
+        "song": "08",
+        "fraction": 0.75
+      },
+      "style": "08",
+      "curve": "ease"
+    },
+    {
+      "at": {
+        "song": "08",
+        "fraction": 1
+      },
+      "style": "08",
+      "values": {
+        "DawnProgress": 0.32,
+        "SkyBrightness": 2,
+        "StarIntensity": 0.52,
+        "MoonVisibility": 0.51,
+        "AuroraIntensity": 0.13,
+        "Sunrise": 0.27
+      },
+      "curve": "smooth"
+    }
+  ]
+}

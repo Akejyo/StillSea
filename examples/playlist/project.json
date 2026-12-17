@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "title": "Night Tide",
+  "artist": "Example Studio",
+  "typography": true,
+  "subtitle": "Across the water",
+  "ending": "Until tomorrow",
+  "tracks": [
+    {
+      "file": "../minimal/Tides.wav",
+      "cover": "../minimal/Disc.png",
+      "style": "deep-night",
+      "title": "Inlet",
+      "artist": "Example Artist"
+    },
+    {
+      "file": "../minimal/Tides.wav",
+      "cover": "../minimal/Disc.png",
+      "style": "emerald-aurora",
+      "title": "Drift",
+      "artist": "Example Artist"
+    },
+    {
+      "file": "../minimal/Tides.wav",
+      "cover": "../minimal/Disc.png",
+      "style": "dawn",
+      "title": "Light",
+      "artist": "Example Artist"
+    }
+  ]
+}

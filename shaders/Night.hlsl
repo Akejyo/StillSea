@@ -1,0 +1,6 @@
+#include "common/field.hlsli"
+#include "aurora/volume.hlsli"
+#include "environment/stars.hlsli"
+#include "environment/sky_moon_atmosphere.hlsli"
+#include "common/view.hlsli"
+#include "ocean/surface_reflection.hlsli"

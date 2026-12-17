@@ -1,0 +1,57 @@
+{
+  "pack": "astronomical",
+  "version": "1",
+  "recipe": "svs-2025-high-byte-lola-1",
+  "checked": "2026-12-16",
+  "checksum_author": "StillSea, measured on official HTTPS downloads",
+  "files": [
+    {
+      "name": "lroc_color_16bit_srgb_4k.tif",
+      "bytes": 61891324,
+      "sha256": "9731fa8af425b6c2f88f277ecca82bf8c603f3743894f64ed7b25c5bfefa22ff",
+      "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004700/a004720/lroc_color_16bit_srgb_4k.tif",
+      "page": "https://science.nasa.gov/svs/cgi-moon-kit/",
+      "format": "RGB16 sRGB TIFF",
+      "size": [
+        4096,
+        2048
+      ]
+    },
+    {
+      "name": "ldem_16_uint.tif",
+      "bytes": 33201026,
+      "sha256": "45a2b32d56e81ed30db07fead8abc842b249b6511219d9ca2c53f81bc2dc5d62",
+      "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004700/a004720/ldem_16_uint.tif",
+      "page": "https://science.nasa.gov/svs/cgi-moon-kit/",
+      "format": "UINT16 TIFF",
+      "size": [
+        5760,
+        2880
+      ]
+    },
+    {
+      "name": "starmap_2020_4k_gal.exr",
+      "bytes": 40550793,
+      "sha256": "bce1d2c364720fd13ebbfaf1d444404a96b7cb4d7d8ddc88d44447358552361a",
+      "url": "https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a004800/a004851/starmap_2020_4k_gal.exr",
+      "page": "https://science.nasa.gov/svs/deep-star-maps-2020/",
+      "format": "RGB HALF EXR",
+      "size": [
+        4096,
+        2048
+      ]
+    }
+  ],
+  "outputs": {
+    "moon": {
+      "bytes": 33554432,
+      "sha256": "7f34f1162a85d3e7d56484d9e58aa272482414f0ba3a831ba6cf9a54871d305f",
+      "format": "RGBA8_SRGB"
+    },
+    "stars": {
+      "bytes": 67108864,
+      "sha256": "78fef6acc7c9129f10a13f45c9e88e6bdf423b0251efb42547f9202c916627aa",
+      "format": "RGBA16F_LE"
+    }
+  }
+}

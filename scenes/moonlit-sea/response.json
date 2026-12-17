@@ -1,0 +1,10 @@
+{
+  "natural": [
+    0.31,
+    0.5,
+    -0.25
+  ],
+  "release": 2.6,
+  "attack": 2.4,
+  "edge_seconds": 0.55
+}

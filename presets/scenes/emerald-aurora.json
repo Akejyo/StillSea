@@ -1,0 +1,31 @@
+{
+  "scene": {
+    "sky": {
+      "brightness": 1,
+      "stars": 1.3,
+      "nebula": 1.25
+    },
+    "moon": {
+      "visibility": 1,
+      "brightness": 1
+    },
+    "aurora": {
+      "intensity": 1.18,
+      "color": [
+        0.69,
+        1.36,
+        1.07
+      ],
+      "coverage": 1,
+      "width": 1.05,
+      "fragmentation": 0.29,
+      "curvature": 0.085
+    },
+    "ocean": {
+      "reflection_strength": 1.29,
+      "glints": 1.19,
+      "roughness": 0.99
+    }
+  },
+  "response": "balanced"
+}

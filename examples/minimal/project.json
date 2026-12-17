@@ -1,0 +1,18 @@
+{
+  "title": "夜空",
+  "subtitle": "Open water",
+  "artist": "Example Studio",
+  "typography": false,
+  "ending": "また明日。",
+  "translation": "Until tomorrow.",
+  "tracks": [
+    {
+      "id": "05",
+      "title": "Tides",
+      "artist": "Example Studio",
+      "album": "Still Water",
+      "file": "Tides.wav",
+      "cover": "Disc.png"
+    }
+  ]
+}

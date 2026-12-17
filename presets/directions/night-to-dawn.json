@@ -1,0 +1,188 @@
+{
+  "keyframes": [
+    {
+      "at": {
+        "progress": 0
+      },
+      "values": {
+        "aurora.intensity": 0.02,
+        "aurora.coverage": 0.5640000000000001,
+        "aurora.color": [
+          1,
+          0.8,
+          1.65
+        ],
+        "aurora.distance": 1.35,
+        "aurora.curvature": -0.03,
+        "aurora.flow_speed": 0.461,
+        "moon.visibility": 0.27,
+        "sky.stars": 0.78,
+        "sky.nebula": 0.78,
+        "atmosphere.dawn": 0.08,
+        "atmosphere.sunrise": 0.04,
+        "ocean.reflection_strength": 0.9
+      }
+    },
+    {
+      "at": {
+        "progress": 0.12
+      },
+      "values": {
+        "aurora.intensity": 0.36,
+        "aurora.coverage": 0.802,
+        "aurora.color": [
+          0.92,
+          0.99,
+          1.4
+        ],
+        "aurora.distance": 1.23,
+        "aurora.curvature": 0.12,
+        "aurora.flow_speed": 0.648,
+        "moon.visibility": 0.84,
+        "sky.stars": 0.91,
+        "sky.nebula": 0.91,
+        "atmosphere.dawn": 0.025,
+        "atmosphere.sunrise": 0.01,
+        "ocean.reflection_strength": 1
+      }
+    },
+    {
+      "at": {
+        "progress": 0.25
+      },
+      "values": {
+        "aurora.intensity": 0.94,
+        "aurora.coverage": 1,
+        "aurora.color": [
+          0.74,
+          1.41,
+          0.98
+        ],
+        "aurora.distance": 0.9,
+        "aurora.curvature": 0.21,
+        "aurora.flow_speed": 0.9670000000000001,
+        "moon.visibility": 1,
+        "sky.stars": 1.15,
+        "sky.nebula": 1.15,
+        "atmosphere.dawn": 0,
+        "atmosphere.sunrise": 0,
+        "ocean.reflection_strength": 1.14
+      }
+    },
+    {
+      "at": {
+        "progress": 0.4
+      },
+      "values": {
+        "aurora.intensity": 0.58,
+        "aurora.coverage": 0.956,
+        "aurora.color": [
+          0.85,
+          0.65,
+          1.8
+        ],
+        "aurora.distance": 1.2,
+        "aurora.curvature": -0.09,
+        "aurora.flow_speed": 0.769,
+        "moon.visibility": 0.94,
+        "sky.stars": 1.32,
+        "sky.nebula": 1.32,
+        "atmosphere.dawn": 0,
+        "atmosphere.sunrise": 0,
+        "ocean.reflection_strength": 1.06
+      }
+    },
+    {
+      "at": {
+        "progress": 0.6
+      },
+      "values": {
+        "aurora.intensity": 1.29,
+        "aurora.coverage": 1,
+        "aurora.color": [
+          0.68,
+          1.4,
+          1.16
+        ],
+        "aurora.distance": 0.95,
+        "aurora.curvature": 0.16,
+        "aurora.flow_speed": 1.1595000000000002,
+        "moon.visibility": 1,
+        "sky.stars": 1.36,
+        "sky.nebula": 1.36,
+        "atmosphere.dawn": 0,
+        "atmosphere.sunrise": 0,
+        "ocean.reflection_strength": 1.4
+      }
+    },
+    {
+      "at": {
+        "progress": 0.75
+      },
+      "values": {
+        "aurora.intensity": 0.44,
+        "aurora.coverage": 0.8580000000000001,
+        "aurora.color": [
+          1.6,
+          0.8,
+          1.51
+        ],
+        "aurora.distance": 1.17,
+        "aurora.curvature": -0.14,
+        "aurora.flow_speed": 0.6920000000000001,
+        "moon.visibility": 0.64,
+        "sky.stars": 1.02,
+        "sky.nebula": 1.02,
+        "atmosphere.dawn": 0.073,
+        "atmosphere.sunrise": 0.15,
+        "ocean.reflection_strength": 1.15
+      }
+    },
+    {
+      "at": {
+        "progress": 0.9
+      },
+      "values": {
+        "aurora.intensity": 0.04,
+        "aurora.coverage": 0.5780000000000001,
+        "aurora.color": [
+          1.98,
+          0.8,
+          1.13
+        ],
+        "aurora.distance": 1.5,
+        "aurora.curvature": 0.07,
+        "aurora.flow_speed": 0.47200000000000003,
+        "moon.visibility": 0.08,
+        "sky.stars": 0.34,
+        "sky.nebula": 0.34,
+        "atmosphere.dawn": 0.69,
+        "atmosphere.sunrise": 0.84,
+        "ocean.reflection_strength": 1
+      }
+    },
+    {
+      "at": {
+        "progress": 1
+      },
+      "values": {
+        "aurora.intensity": 0.12,
+        "aurora.coverage": 0.634,
+        "aurora.color": [
+          1.3,
+          0.83,
+          1.52
+        ],
+        "aurora.distance": 1.37,
+        "aurora.curvature": 0,
+        "aurora.flow_speed": 0.516,
+        "moon.visibility": 0.46,
+        "sky.stars": 0.83,
+        "sky.nebula": 0.83,
+        "atmosphere.dawn": 0.24,
+        "atmosphere.sunrise": 0.23,
+        "ocean.reflection_strength": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "night-web.mp4": {
+    "path": "night-web.mp4",
+    "sha256": "bde71ff48bc835861194b0ecd668f97b7967f7aae63567800416b4998ae70232"
+  },
+  "board.jpg": {
+    "path": "site/images/board.jpg",
+    "sha256": "0122bc56c44895e2d5ab7b76c26a86d1ad89f8652e2fd0ffdd27fa46e5f3f931"
+  },
+  "daybreak.jpg": {
+    "path": "site/images/daybreak.jpg",
+    "sha256": "2d545dfc0c179d87e30825ff4932cc3c6cafb727064cbcfce5dae6f507d2d981"
+  },
+  "deep-space.jpg": {
+    "path": "site/images/deep-space.jpg",
+    "sha256": "88bcbe5c6fb11b2cbc55b96a1a3e172d3187589862e868fabd0830a43585b416"
+  },
+  "emerald.jpg": {
+    "path": "site/images/emerald.jpg",
+    "sha256": "7fcc10628b8b8434ede27ff5326da6a2c8f025eee43932b12bbbfe69aff45247"
+  },
+  "proof.jpg": {
+    "path": "site/images/proof.jpg",
+    "sha256": "b3394308a156903306dc6b139d72b54be6f65b710962ab54dbc53711582de3d4"
+  },
+  "Before.jpg": {
+    "path": "site/images/Before.jpg",
+    "sha256": "c9e7f49718daf81db004a693f3dc75440394b31125902134636d5ac1d3d4b5b2"
+  },
+  "After.jpg": {
+    "path": "site/images/After.jpg",
+    "sha256": "20d1178fb0e000a9d276ad1b2e0d7085a2b96c14c05036dd084882508be9eb3a"
+  },
+  "ebgaramond-EBGaramond-Italic.ttf": {
+    "path": "assets/fonts/ebgaramond-EBGaramond-Italic.ttf",
+    "sha256": "bba2c4499c93c9612b90b9825d32b07da52fce2fe57562a1eb6b833553f93c4e"
+  },
+  "ebgaramond-EBGaramond.ttf": {
+    "path": "assets/fonts/ebgaramond-EBGaramond.ttf",
+    "sha256": "ef9512f92f6d579e5dc75af59a5a4b1b8b47d2eda89e00b954d44520e5369027"
+  },
+  "ebgaramond-OFL.txt": {
+    "path": "assets/fonts/ebgaramond-OFL.txt",
+    "sha256": "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7"
+  },
+  "motion.mp4": {
+    "path": "motion.mp4",
+    "sha256": "a9235663dc83706d2ab41cf5edfccb1128a6f1e37e818d05a4378f6bb8ac9353"
+  }
+}

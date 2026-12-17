@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "title": "Tides",
+  "artist": "Example Studio",
+  "tracks": [
+    {
+      "file": "../minimal/Tides.wav"
+    }
+  ],
+  "scene": "emerald-aurora",
+  "assets": {
+    "pack": "astronomical",
+    "version": "1"
+  }
+}

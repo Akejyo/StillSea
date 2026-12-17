@@ -1,0 +1,65 @@
+{
+  "default": {
+    "gap": 4,
+    "duration": 45,
+    "curve": "smoother"
+  },
+  "joins": {
+    "01-02": {
+      "gap": 4,
+      "duration": 45,
+      "start": null,
+      "end": null,
+      "curve": "smoother",
+      "parameters": {}
+    },
+    "02-03": {
+      "gap": 3,
+      "duration": 30,
+      "start": null,
+      "end": null,
+      "curve": "smoother",
+      "parameters": {}
+    },
+    "03-04": {
+      "gap": 5,
+      "duration": 60,
+      "start": null,
+      "end": null,
+      "curve": "smoother",
+      "parameters": {}
+    },
+    "04-05": {
+      "gap": 6,
+      "duration": 90,
+      "start": null,
+      "end": null,
+      "curve": "smoother",
+      "parameters": {}
+    },
+    "05-06": {
+      "gap": 8,
+      "duration": 120,
+      "start": null,
+      "end": null,
+      "curve": "smoother",
+      "parameters": {}
+    },
+    "06-07": {
+      "gap": 12,
+      "duration": 180,
+      "start": null,
+      "end": null,
+      "curve": "smoother",
+      "parameters": {}
+    },
+    "07-08": {
+      "gap": 15,
+      "duration": 60,
+      "start": null,
+      "end": null,
+      "curve": "smoother",
+      "parameters": {}
+    }
+  }
+}

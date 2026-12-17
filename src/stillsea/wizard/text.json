@@ -1,0 +1,454 @@
+{
+  "unknown": [
+    "未检测",
+    "Not tested"
+  ],
+  "ok": [
+    "通过",
+    "OK"
+  ],
+  "missing": [
+    "缺失或失败",
+    "Missing or failed"
+  ],
+  "python": [
+    "安装 64 位 CPython 3.12–3.14，含 pip 与 venv。https://www.python.org/downloads/windows/",
+    "Install x64 CPython 3.12–3.14 with pip and venv. https://www.python.org/downloads/windows/"
+  ],
+  "vs": [
+    "选择 VS Build Tools 的「使用 C++ 的桌面开发」、MSVC x64、Windows SDK 和 CMake。https://visualstudio.microsoft.com/downloads/",
+    "Choose VS Build Tools, Desktop development with C++, MSVC x64, Windows SDK and CMake. https://visualstudio.microsoft.com/downloads/"
+  ],
+  "cmake": [
+    "安装支持当前 VS 的 CMake 3.24+。https://cmake.org/download/",
+    "Install CMake 3.24+ supporting your VS version. https://cmake.org/download/"
+  ],
+  "media": [
+    "安装含 FFprobe、AAC、NVENC 的 FFmpeg 完整版，将 bin 加入 PATH 后重开。https://ffmpeg.org/download.html",
+    "Use a full FFmpeg build including FFprobe, AAC and NVENC. Add bin to PATH and restart. https://ffmpeg.org/download.html"
+  ],
+  "gpu": [
+    "检查 NVIDIA 显卡驱动和 FFmpeg 的 NVENC 支持，可单独尝试静帧。https://www.nvidia.com/Download/index.aspx",
+    "Check NVIDIA driver and NVENC support in FFmpeg. Stills can work without NVENC. https://www.nvidia.com/Download/index.aspx"
+  ],
+  "stillhint": [
+    "静帧需要可用的渲染器、FFmpeg 与 FFprobe。",
+    "Stills require the renderer, FFmpeg and FFprobe."
+  ],
+  "after": [
+    "完成构建后重试",
+    "Check again after building"
+  ],
+  "share": [
+    "可分享状态摘要（仅能力项）",
+    "Shareable capability flags"
+  ],
+  "log": [
+    "本机详细日志，请勿直接分享",
+    "Private log, keep local"
+  ],
+  "workspace": [
+    "工作目录",
+    "Workspace"
+  ],
+  "env": [
+    "项目环境",
+    "Project environment"
+  ],
+  "new": [
+    "需要准备项目依赖。",
+    "Local dependencies needed."
+  ],
+  "setup": [
+    "将在工程内新建隔离环境，安装本项目与固定版本依赖，已有环境保留。",
+    "Create a local venv and install this checkout and pinned dependencies. Existing environments are kept."
+  ],
+  "offline": [
+    "仅使用本地 wheel。",
+    "Local wheels only."
+  ],
+  "online": [
+    "pip 可能联网下载依赖，可选本地 wheel 目录离线安装。",
+    "pip may download dependencies. Select local wheels for offline setup."
+  ],
+  "buildnote": [
+    "将编译 x64 C++ 渲染器和 HLSL，可能等待数分钟。不安装系统组件，不获取天文图。",
+    "Build x64 C++ and HLSL locally. This can take minutes. No system installs or sky downloads."
+  ],
+  "consent": [
+    "Y 准备 · W 选择离线依赖并准备 · R 重查 · E English · N 退出",
+    "Y prepare · W choose local wheels and prepare · R recheck · E 中文 · N quit"
+  ],
+  "wheelpath": [
+    "本地 wheel 目录",
+    "Local wheel directory"
+  ],
+  "venv": [
+    "创建本地 Python 环境",
+    "Creating local Python environment"
+  ],
+  "pip": [
+    "安装项目与固定版本依赖",
+    "Installing package and pinned dependencies"
+  ],
+  "pipcheck": [
+    "检查依赖",
+    "Checking dependencies"
+  ],
+  "build": [
+    "编译 C++ 渲染器",
+    "Building C++ renderer"
+  ],
+  "buildhelp": [
+    "检查 VS、SDK 和 CMake，确认有写入权限。移动工程后可选新的 STILLSEA_WORKSPACE 再重试。",
+    "Check VS, SDK, CMake and write access. Try a fresh STILLSEA_WORKSPACE after moving the source."
+  ],
+  "limited": [
+    "R 重试 · M 仅管理项目和资源",
+    "R retry · M manage projects and assets only"
+  ],
+  "piphelp": [
+    "检查网络或 wheel 是否匹配当前 Python。用完整依赖再启动，保留旧环境。",
+    "Check connectivity or supply wheels matching Python. Relaunch with all dependencies. Old environments are kept."
+  ],
+  "wheels": [
+    "请选择含 .whl 文件的目录。",
+    "Choose a directory containing .whl files."
+  ],
+  "permission": [
+    "请改用可写的工程目录和工作区，然后重试。",
+    "Choose a writable checkout and workspace and retry."
+  ],
+  "space": [
+    "空间不足。释放空间或切换到空间充足的工作区。",
+    "Free disk space or choose another workspace."
+  ],
+  "busy": [
+    "此工作区已有写入任务。请等它结束后重试。",
+    "Wait for the active writer in this workspace to finish."
+  ],
+  "failed": [
+    "未完成。请检查输入和环境，查看本机日志后重试。",
+    "Check input and environment, see the local log, then retry."
+  ],
+  "broken": [
+    "天文资源不完整，请导入或安装后重试。",
+    "Import or install the missing astronomical pack and retry."
+  ],
+  "retry": [
+    "R 重试 · 其他键返回",
+    "R retry · other keys go back"
+  ],
+  "cancel": [
+    "已停止。重新打开相同项目，选择恢复并使用相同档位与范围。",
+    "Stopped. Reopen the same project and resume with the same profile and range."
+  ],
+  "encoding": [
+    "渲染与编码",
+    "Render + encode"
+  ],
+  "HLSL": [
+    "编译着色器",
+    "Compiling shaders"
+  ],
+  "Audio": [
+    "分析音乐",
+    "Analyzing audio"
+  ],
+  "Generating": [
+    "生成资源",
+    "Generating"
+  ],
+  "Timeline": [
+    "时间轴",
+    "Timeline"
+  ],
+  "Reusing": [
+    "复用已校验片段",
+    "Reusing verified segment"
+  ],
+  "Muxing": [
+    "封装与核验",
+    "Mux and verify"
+  ],
+  "Committed": [
+    "已保存片段",
+    "Committed"
+  ],
+  "menu": [
+    "\nA 快速体验   B 创建或打开项目   C 天文资源   D 检查与帮助   E English   Q 退出",
+    "\nA Quick start   B Create or open   C Sky maps   D Diagnostics   E 中文   Q Quit"
+  ],
+  "output": [
+    "输出目录",
+    "Output folder"
+  ],
+  "support": [
+    "/b 返回 · Ctrl+C 停止 · 日志仅保存在本机",
+    "/b back · Ctrl+C stop · logs stay local"
+  ],
+  "local": [
+    "离线可用",
+    "offline"
+  ],
+  "unchecked": [
+    "存在缓存，使用前校验",
+    "cache present, checked on use"
+  ],
+  "optional": [
+    "可选安装",
+    "optional"
+  ],
+  "command": [
+    "复现命令（PowerShell，已建议新文件名）",
+    "Reproduce in PowerShell with the suggested new filename"
+  ],
+  "asset_status": [
+    "核对资源状态",
+    "Checking maps"
+  ],
+  "asset_install": [
+    "获取与构建",
+    "Installing maps"
+  ],
+  "asset_import": [
+    "校验与导入",
+    "Checking and importing"
+  ],
+  "asset_build": [
+    "本地转换",
+    "Converting maps"
+  ],
+  "asset_verify": [
+    "校验原始文件和转换产物",
+    "Verifying maps"
+  ],
+  "assethelp": [
+    "请检查官方文件、磁盘或网络后重试。可返回使用 Standard。",
+    "Check the official files, free space or network. Standard remains available."
+  ],
+  "cached": [
+    "已通过校验，可离线使用",
+    "Verified for offline use"
+  ],
+  "remaining": [
+    "待下载 / 全量",
+    "Remaining / total"
+  ],
+  "free": [
+    "可用",
+    "Free"
+  ],
+  "asset_menu": [
+    "D 安装或修复   I 本地导入   V 校验   B 返回",
+    "D install or repair   I import   V verify   B back"
+  ],
+  "official": [
+    "三份官方原文件所在目录",
+    "Folder of three original NASA files"
+  ],
+  "online_ask": [
+    "从 NASA 官方地址下载以上缺少的文件？Y 确认",
+    "Download missing files from NASA? Y confirms"
+  ],
+  "declined": [
+    "未启动，已有文件保持原样。",
+    "Skipped. Existing files are unchanged."
+  ],
+  "validate": [
+    "验证项目、解码并准备时间轴",
+    "Validate project, decode and prepare timeline"
+  ],
+  "length": [
+    "时长",
+    "Duration"
+  ],
+  "cover": [
+    "缺封面时使用内嵌图、同目录封面或自动占位图。",
+    "Missing covers use embedded art, a neighboring image or a generated placeholder."
+  ],
+  "project": [
+    "可编辑项目",
+    "Editable project"
+  ],
+  "profiles": [
+    "静帧与预览 1080p · H.264 + AAC 最长 15 秒   /   成片 4K · HEVC Main10 + AAC   /   24 fps",
+    "Still and preview 1080p · H.264 + AAC up to 15 s   /   Final 4K · HEVC Main10 + AAC   /   24 fps"
+  ],
+  "badproject": [
+    "请检查 JSON、音频、日志中标出的曲目及 FFmpeg，再重新打开。",
+    "Check JSON, audio, the indicated track in the log and FFmpeg. Open the project again."
+  ],
+  "second": [
+    "全片秒数，直接回车取首曲音乐段",
+    "Film second, Enter for music in the first track"
+  ],
+  "sample": [
+    "实际成片区间",
+    "Film interval"
+  ],
+  "badtime": [
+    "检查秒数或曲目序号。重名请用 T id:唯一ID。",
+    "Check time or occurrence. Use T id:ID to disambiguate."
+  ],
+  "nostop": [
+    "片长不超过一个分段。请用 R 成片或先在 JSON 中缩短 output.segment_seconds。",
+    "Only one segment. Choose R or shorten output.segment_seconds in the project."
+  ],
+  "final": [
+    "正式输出确认",
+    "Confirm final export"
+  ],
+  "confirm": [
+    "输入 RENDER 才开始，回车取消",
+    "Type RENDER to begin. Enter cancels"
+  ],
+  "frame": [
+    "渲染静帧",
+    "Rendering still"
+  ],
+  "moviehelp": [
+    "检查 NVENC、剩余空间和日志，回到同一项目用 U 恢复正式渲染。",
+    "Check NVENC, space and logs. Return to this project and choose U to resume the final film."
+  ],
+  "done": [
+    "已生成",
+    "Saved"
+  ],
+  "open": [
+    "O 打开文件   D 打开目录   回车继续",
+    "O open file   D open folder   Enter continue"
+  ],
+  "first_movie": [
+    "生成 15 秒有声预览？Y 确认",
+    "Make a 15 s music preview? Y confirms"
+  ],
+  "actions": [
+    "F 静帧   P 预览   E 编辑副本   S 保存返回   R 成片   T 仅首段   U 恢复成片   B 返回",
+    "F still   P preview   E edit copy   S save and return   R final   T first segment   U resume final   B back"
+  ],
+  "help": [
+    "R 重查   L 日志目录   B 返回",
+    "R retry   L log folder   B back"
+  ],
+  "order": [
+    "回车确认顺序，或输入完整编号顺序，如 3 1 2",
+    "Enter accepts. To reorder type all numbers, e.g. 3 1 2"
+  ],
+  "source": [
+    "粘贴或拖入音频、目录或 project.json，多个文件请分别加双引号",
+    "Drop or paste audio, a folder or project.json. Quote each path for multiple files"
+  ],
+  "skip": [
+    "无法读取，已跳过",
+    "Unreadable, skipped"
+  ],
+  "empty": [
+    "未找到可解码的 WAV、FLAC、MP3、M4A 或 OGG，请检查输入或 FFmpeg。",
+    "No readable WAV, FLAC, MP3, M4A or OGG. Check input and FFmpeg."
+  ],
+  "select": [
+    "输入编号或名称，回车接受默认",
+    "Number or name, Enter accepts default"
+  ],
+  "invalid": [
+    "请输入列表中的有效选项。",
+    "Choose a listed option."
+  ],
+  "legacy": [
+    "旧版项目可直接渲染。请用文本编辑器编辑旧版，向导编辑仅支持 v2。",
+    "Legacy files render directly. Use a text editor for legacy configuration. Wizard edits require v2."
+  ],
+  "copy": [
+    "将另存为 v2 副本。显式的高级设置仍优先于预设。",
+    "Saving a new v2 project. Explicit overrides still take priority over presets."
+  ],
+  "reorder": [
+    "重新排序？Y 确认",
+    "Change order? Y confirms"
+  ],
+  "scene": [
+    "画面",
+    "Scene"
+  ],
+  "music_response": [
+    "音乐响应",
+    "Music response"
+  ],
+  "pack": [
+    "资源 · Standard 离线，Astronomical 推荐高质量",
+    "Maps · Standard offline, Astronomical recommended for high quality"
+  ],
+  "BBCA": [
+    "BBCA 片头、专辑和片尾",
+    "BBCA titles, albums and ending"
+  ],
+  "title": [
+    "作品标题",
+    "Title"
+  ],
+  "credit": [
+    "视觉署名，允许留空，输入 - 清除",
+    "Visual credit, optional. Use - to clear"
+  ],
+  "keep": [
+    "保留原配置",
+    "Keep"
+  ],
+  "custom": [
+    "保留已有自定义纹理",
+    "Keeping custom textures"
+  ],
+  "separate": [
+    "原环境缺少依赖、版本不匹配或指向其他工程。保留原目录，改用独立修复环境。",
+    "Existing environment is incomplete or from another checkout. A separate environment will preserve it."
+  ],
+  "fixenv": [
+    "本地依赖未就绪。请重新打开 Start StillSea.cmd 后确认准备。",
+    "Project dependencies are missing. Reopen Start StillSea.cmd and confirm setup."
+  ],
+  "scan": [
+    "正在校验音频",
+    "Checking audio"
+  ],
+  "legacycopy": [
+    "旧版项目已另存。用文本编辑器调整高级参数。",
+    "Saved a legacy copy. Use a text editor for advanced edits."
+  ],
+  "saved": [
+    "已保存，可从 B 重新打开。",
+    "Saved. Open it again with B."
+  ],
+  "stop": [
+    "仅制作首段并保存检查点",
+    "First segment only, then checkpoint"
+  ],
+  "ready": [
+    "本地依赖和渲染器已就绪。",
+    "Local environment and renderer ready."
+  ],
+  "needsbuild": [
+    "依赖已就绪，渲染器或着色器需要构建或修复。",
+    "Dependencies ready. Build or repair renderer and shaders."
+  ],
+  "diagnostic": [
+    "打开 D 查看安装与硬件指引。",
+    "Use D for tool and hardware guidance."
+  ],
+  "range": [
+    "回车 Quick 连播最多 15 秒 · T 02 或 T id:曲目ID 只看一曲 · 数字为成片秒数",
+    "Enter Quick up to 15 s across tracks · T 02 or T id:ID for one track · number for film seconds"
+  ],
+  "long_gap": [
+    "超过一半是间隔，建议选择 Track 或 Story。",
+    "Mostly gaps. Try Track or Story."
+  ],
+  "inward_frame_rounding": [
+    "按 24 fps 向内对齐，取曲内完整帧。",
+    "Using complete 24 fps frames inside this track."
+  ],
+  "subframe": [
+    "不足一个完整帧，保留相交画面，音频隔离至所选曲目。",
+    "One intersecting picture with isolated audio, less than a full frame available."
+  ]
+}

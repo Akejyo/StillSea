@@ -1,0 +1,1071 @@
+{
+  "sky.color": {
+    "type": "color",
+    "default": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "minimum": 0,
+    "maximum": 2,
+    "unit": "linear RGB",
+    "recommended": [
+      0.36,
+      1.64
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "linear light",
+    "slot": "SkyTint",
+    "description": "Linear multiplier for sky color",
+    "world": "SkyColor"
+  },
+  "aurora.color": {
+    "type": "color",
+    "default": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "minimum": 0,
+    "maximum": 2,
+    "unit": "linear RGB",
+    "recommended": [
+      0.36,
+      1.64
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "linear light",
+    "slot": "Veil",
+    "description": "Linear multiplier for aurora color",
+    "world": "AuroraColor"
+  },
+  "ocean.color": {
+    "type": "color",
+    "default": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "minimum": 0,
+    "maximum": 2,
+    "unit": "linear RGB",
+    "recommended": [
+      0.36,
+      1.64
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "linear light",
+    "slot": "SeaTint",
+    "description": "Linear multiplier for ocean color",
+    "world": "OceanColor"
+  },
+  "sky.zenith": {
+    "type": "color",
+    "default": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "minimum": 0,
+    "maximum": 2,
+    "unit": "linear RGB",
+    "recommended": [
+      0.36,
+      1.64
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "linear light",
+    "slot": "MorphA.w",
+    "description": "Linear multiplier for sky zenith",
+    "world": null
+  },
+  "sky.horizon": {
+    "type": "color",
+    "default": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "minimum": 0,
+    "maximum": 2,
+    "unit": "linear RGB",
+    "recommended": [
+      0.36,
+      1.64
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "linear light",
+    "slot": "SkyTint.w",
+    "description": "Linear multiplier for sky horizon",
+    "world": null
+  },
+  "sky.nebula_tint": {
+    "type": "color",
+    "default": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "minimum": 0,
+    "maximum": 2,
+    "unit": "linear RGB",
+    "recommended": [
+      0.36,
+      1.64
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "linear light",
+    "slot": "MorphF.w",
+    "description": "Linear multiplier for sky nebula_tint",
+    "world": null
+  },
+  "moon.tint": {
+    "type": "color",
+    "default": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "minimum": 0,
+    "maximum": 2,
+    "unit": "linear RGB",
+    "recommended": [
+      0.36,
+      1.64
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "linear light",
+    "slot": "Veil.w",
+    "description": "Linear multiplier for moon tint",
+    "world": null
+  },
+  "atmosphere.warmth": {
+    "type": "color",
+    "default": [
+      1,
+      0.465,
+      0.185
+    ],
+    "minimum": 0,
+    "maximum": 2,
+    "unit": "linear RGB",
+    "recommended": [
+      0.36,
+      1.64
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "linear light",
+    "slot": "Warm",
+    "description": "Linear multiplier for atmosphere warmth",
+    "world": null
+  },
+  "sky.brightness": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0,
+    "maximum": 4,
+    "unit": "factor",
+    "recommended": [
+      0.72,
+      3.28
+    ],
+    "keyframe": true,
+    "music": true,
+    "interpolation": "scalar",
+    "slot": "Light.x",
+    "description": "Control sky brightness",
+    "world": "SkyBrightness"
+  },
+  "sky.stars": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0,
+    "maximum": 5,
+    "unit": "factor",
+    "recommended": [
+      0.9,
+      4.1
+    ],
+    "keyframe": true,
+    "music": true,
+    "interpolation": "scalar",
+    "slot": "Galaxy.y",
+    "description": "Control sky stars",
+    "world": "StarIntensity"
+  },
+  "moon.visibility": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0,
+    "maximum": 1,
+    "unit": "factor",
+    "recommended": [
+      0.18,
+      0.82
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "Air.x",
+    "description": "Control moon visibility",
+    "world": "MoonVisibility"
+  },
+  "moon.contrast": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0.4,
+    "maximum": 1.7,
+    "unit": "factor",
+    "recommended": [
+      0.634,
+      1.466
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "Air.y",
+    "description": "Control moon contrast",
+    "world": "MoonContrast"
+  },
+  "atmosphere.density": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0.1,
+    "maximum": 2.2,
+    "unit": "factor",
+    "recommended": [
+      0.478,
+      1.822
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "Air.z",
+    "description": "Control atmosphere density",
+    "world": "AtmosphereDensity"
+  },
+  "atmosphere.dawn": {
+    "type": "number",
+    "default": 0,
+    "minimum": 0,
+    "maximum": 1,
+    "unit": "factor",
+    "recommended": [
+      0.18,
+      0.82
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "Surface.y",
+    "description": "Control atmosphere dawn",
+    "world": "DawnProgress"
+  },
+  "atmosphere.sunrise": {
+    "type": "number",
+    "default": 0,
+    "minimum": 0,
+    "maximum": 1,
+    "unit": "factor",
+    "recommended": [
+      0.18,
+      0.82
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "SunCtl.y",
+    "description": "Control atmosphere sunrise",
+    "world": "Sunrise"
+  },
+  "aurora.intensity": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0,
+    "maximum": 2.4,
+    "unit": "factor",
+    "recommended": [
+      0.432,
+      1.968
+    ],
+    "keyframe": true,
+    "music": true,
+    "interpolation": "scalar",
+    "slot": "Light.y",
+    "description": "Control aurora intensity",
+    "world": "AuroraIntensity"
+  },
+  "aurora.coverage": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0,
+    "maximum": 1.3,
+    "unit": "factor",
+    "recommended": [
+      0.234,
+      1.066
+    ],
+    "keyframe": true,
+    "music": true,
+    "interpolation": "scalar",
+    "slot": "Light.z",
+    "description": "Control aurora coverage",
+    "world": "AuroraCoverage"
+  },
+  "ocean.roughness": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0.1,
+    "maximum": 2,
+    "unit": "factor",
+    "recommended": [
+      0.442,
+      1.658
+    ],
+    "keyframe": true,
+    "music": true,
+    "interpolation": "scalar",
+    "slot": "Surface.x",
+    "description": "Control ocean roughness",
+    "world": "OceanRoughness"
+  },
+  "sky.nebula": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0,
+    "maximum": 6,
+    "unit": "factor",
+    "recommended": [
+      1.08,
+      4.92
+    ],
+    "keyframe": true,
+    "music": true,
+    "interpolation": "scalar",
+    "slot": "RangeCtl.w",
+    "description": "Diffuse star atlas gain",
+    "world": null
+  },
+  "moon.brightness": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0,
+    "maximum": 3,
+    "unit": "factor",
+    "recommended": [
+      0.54,
+      2.46
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "Mist.w/0",
+    "description": "Surface light",
+    "world": null
+  },
+  "moon.scale": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0.4,
+    "maximum": 1.36,
+    "unit": "factor",
+    "recommended": [
+      0.573,
+      1.187
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "Air.w",
+    "description": "Radius relative to distance",
+    "world": null
+  },
+  "moon.azimuth": {
+    "type": "number",
+    "default": 11.57,
+    "minimum": -65,
+    "maximum": 65,
+    "unit": "degrees",
+    "recommended": [
+      -41.6,
+      41.6
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "Light.w/0",
+    "description": "Horizontal bearing",
+    "world": null
+  },
+  "moon.elevation": {
+    "type": "number",
+    "default": 0,
+    "minimum": -28,
+    "maximum": 48,
+    "unit": "degrees",
+    "recommended": [
+      -14.32,
+      34.32
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "Light.w/1",
+    "description": "Latitude of disk center",
+    "world": null
+  },
+  "moon.phase": {
+    "type": "number",
+    "default": -0.26,
+    "minimum": -1,
+    "maximum": 1,
+    "unit": "factor",
+    "recommended": [
+      -0.64,
+      0.64
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "SeaTint.w/0",
+    "description": "Light vector depth",
+    "world": null
+  },
+  "moon.edge": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0.2,
+    "maximum": 3,
+    "unit": "factor",
+    "recommended": [
+      0.704,
+      2.496
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "SeaTint.w/1",
+    "description": "Atmospheric limb softness",
+    "world": null
+  },
+  "atmosphere.low": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0.15,
+    "maximum": 2.5,
+    "unit": "factor",
+    "recommended": [
+      0.573,
+      2.077
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "Surface.w/0",
+    "description": "Low ray extinction",
+    "world": null
+  },
+  "atmosphere.high": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0.15,
+    "maximum": 2.5,
+    "unit": "factor",
+    "recommended": [
+      0.573,
+      2.077
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "Surface.w/1",
+    "description": "Upper optical depth",
+    "world": null
+  },
+  "atmosphere.scattering": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0.2,
+    "maximum": 3,
+    "unit": "factor",
+    "recommended": [
+      0.704,
+      2.496
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "Mist.w/1",
+    "description": "Airlight gain",
+    "world": null
+  },
+  "atmosphere.fog": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0.1,
+    "maximum": 3,
+    "unit": "factor",
+    "recommended": [
+      0.622,
+      2.478
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "Mist.yz",
+    "description": "Marine extinction",
+    "world": null
+  },
+  "aurora.offset": {
+    "type": "number",
+    "default": 0,
+    "minimum": -0.75,
+    "maximum": 0.75,
+    "unit": "factor",
+    "recommended": [
+      -0.48,
+      0.48
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "MorphA.y",
+    "description": "Arc translation",
+    "world": null
+  },
+  "aurora.orientation": {
+    "type": "number",
+    "default": 0,
+    "minimum": -180,
+    "maximum": 180,
+    "unit": "degrees",
+    "recommended": [
+      -115.2,
+      115.2
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "shortest angle",
+    "slot": "MorphA.z",
+    "description": "Arc rotation",
+    "world": null
+  },
+  "aurora.curvature": {
+    "type": "number",
+    "default": 0,
+    "minimum": -0.45,
+    "maximum": 0.45,
+    "unit": "factor",
+    "recommended": [
+      -0.288,
+      0.288
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "MorphB.x",
+    "description": "Arc bend",
+    "world": null
+  },
+  "aurora.width": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0.48,
+    "maximum": 1.8,
+    "unit": "factor",
+    "recommended": [
+      0.718,
+      1.562
+    ],
+    "keyframe": true,
+    "music": true,
+    "interpolation": "scalar",
+    "slot": "MorphB.y",
+    "description": "Ribbon thickness",
+    "world": null
+  },
+  "aurora.distance": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0.58,
+    "maximum": 1.8,
+    "unit": "factor",
+    "recommended": [
+      0.8,
+      1.58
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "MorphB.z",
+    "description": "Scale from eye",
+    "world": null
+  },
+  "aurora.spread": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0.52,
+    "maximum": 1.8,
+    "unit": "factor",
+    "recommended": [
+      0.75,
+      1.57
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "MorphC.x",
+    "description": "Layer separation",
+    "world": null
+  },
+  "aurora.fold_scale": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0.45,
+    "maximum": 2,
+    "unit": "factor",
+    "recommended": [
+      0.729,
+      1.721
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "MorphC.y",
+    "description": "Fold spacing",
+    "world": null
+  },
+  "aurora.fold_strength": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0.1,
+    "maximum": 2,
+    "unit": "factor",
+    "recommended": [
+      0.442,
+      1.658
+    ],
+    "keyframe": true,
+    "music": true,
+    "interpolation": "scalar",
+    "slot": "MorphC.z",
+    "description": "Fold depth",
+    "world": null
+  },
+  "aurora.branches": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0,
+    "maximum": 1.8,
+    "unit": "factor",
+    "recommended": [
+      0.324,
+      1.476
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "MorphD.x",
+    "description": "Secondary branches",
+    "world": null
+  },
+  "aurora.fragmentation": {
+    "type": "number",
+    "default": 0.22,
+    "minimum": 0,
+    "maximum": 1,
+    "unit": "factor",
+    "recommended": [
+      0.18,
+      0.82
+    ],
+    "keyframe": true,
+    "music": true,
+    "interpolation": "scalar",
+    "slot": "MorphD.y",
+    "description": "Discontinuity",
+    "world": null
+  },
+  "aurora.aperture": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0.2,
+    "maximum": 1,
+    "unit": "factor",
+    "recommended": [
+      0.344,
+      0.856
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "MorphD.z",
+    "description": "Local opening",
+    "world": null
+  },
+  "aurora.activity": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0,
+    "maximum": 2,
+    "unit": "factor",
+    "recommended": [
+      0.36,
+      1.64
+    ],
+    "keyframe": true,
+    "music": true,
+    "interpolation": "scalar",
+    "slot": "MorphE.x",
+    "description": "Internal displacement",
+    "world": null
+  },
+  "aurora.curl": {
+    "type": "number",
+    "default": 0,
+    "minimum": -1,
+    "maximum": 1,
+    "unit": "factor",
+    "recommended": [
+      -0.64,
+      0.64
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "MorphE.y",
+    "description": "Local twist",
+    "world": null
+  },
+  "aurora.withdrawal": {
+    "type": "number",
+    "default": 0,
+    "minimum": 0,
+    "maximum": 1,
+    "unit": "factor",
+    "recommended": [
+      0.18,
+      0.82
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "MorphE.z",
+    "description": "Erosion and retreat",
+    "world": null
+  },
+  "aurora.flow_speed": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0,
+    "maximum": 2,
+    "unit": "factor",
+    "recommended": [
+      0.36,
+      1.64
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "integrated",
+    "slot": "MorphF.x",
+    "description": "Integrated material flow",
+    "world": null
+  },
+  "aurora.drift_speed": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0,
+    "maximum": 3,
+    "unit": "factor",
+    "recommended": [
+      0.54,
+      2.46
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "integrated",
+    "slot": "MorphA.yz",
+    "description": "Integrated slow drift",
+    "world": null
+  },
+  "ocean.wave_strength": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0,
+    "maximum": 2,
+    "unit": "factor",
+    "recommended": [
+      0.36,
+      1.64
+    ],
+    "keyframe": true,
+    "music": true,
+    "interpolation": "scalar",
+    "slot": "WaveB.w",
+    "description": "Natural wave amplitude",
+    "world": null
+  },
+  "ocean.wave_speed": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0,
+    "maximum": 2,
+    "unit": "factor",
+    "recommended": [
+      0.36,
+      1.64
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "integrated",
+    "slot": "WaveA.w",
+    "description": "Integrated sea clock",
+    "world": null
+  },
+  "ocean.reflection_strength": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0,
+    "maximum": 2,
+    "unit": "factor",
+    "recommended": [
+      0.36,
+      1.64
+    ],
+    "keyframe": true,
+    "music": true,
+    "interpolation": "scalar",
+    "slot": "Optics.w",
+    "description": "Near reflection gain",
+    "world": null
+  },
+  "ocean.disturbance": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0.1,
+    "maximum": 2,
+    "unit": "factor",
+    "recommended": [
+      0.442,
+      1.658
+    ],
+    "keyframe": true,
+    "music": true,
+    "interpolation": "scalar",
+    "slot": "Scatter.w",
+    "description": "Reflection normal slope",
+    "world": null
+  },
+  "ocean.glints": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0,
+    "maximum": 2,
+    "unit": "factor",
+    "recommended": [
+      0.36,
+      1.64
+    ],
+    "keyframe": true,
+    "music": true,
+    "interpolation": "scalar",
+    "slot": "SunCtl.w",
+    "description": "Bright reflection gain",
+    "world": null
+  },
+  "ocean.moon_reflection": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0,
+    "maximum": 2,
+    "unit": "factor",
+    "recommended": [
+      0.36,
+      1.64
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "Warm.w/0",
+    "description": "Lunar reflection multiplier",
+    "world": null
+  },
+  "ocean.aurora_reflection": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0,
+    "maximum": 2,
+    "unit": "factor",
+    "recommended": [
+      0.36,
+      1.64
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "Warm.w/1",
+    "description": "Polar reflection multiplier",
+    "world": null
+  },
+  "ocean.music": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0,
+    "maximum": 2,
+    "unit": "factor",
+    "recommended": [
+      0.36,
+      1.64
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "Surface.z",
+    "description": "Swell event response",
+    "world": null
+  },
+  "camera.height": {
+    "type": "number",
+    "default": 1.1,
+    "minimum": 0.5,
+    "maximum": 2.6,
+    "unit": "m",
+    "recommended": [
+      0.878,
+      2.222
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "Glint.w/0",
+    "description": "Eye height",
+    "world": null
+  },
+  "camera.pitch": {
+    "type": "number",
+    "default": 8,
+    "minimum": -12,
+    "maximum": 28,
+    "unit": "degrees",
+    "recommended": [
+      -4.8,
+      20.8
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "Galaxy.w",
+    "description": "Positive looks upward",
+    "world": null
+  },
+  "camera.fov": {
+    "type": "number",
+    "default": 90,
+    "minimum": 55,
+    "maximum": 112,
+    "unit": "degrees",
+    "recommended": [
+      65.26,
+      101.74
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "Glint.w/1",
+    "description": "Horizontal field of view",
+    "world": null
+  },
+  "post.exposure": {
+    "type": "number",
+    "default": 0,
+    "minimum": -3,
+    "maximum": 3,
+    "unit": "EV",
+    "recommended": [
+      -1.92,
+      1.92
+    ],
+    "keyframe": true,
+    "music": true,
+    "interpolation": "scalar",
+    "slot": "world.x",
+    "description": "Background exposure before display transfer",
+    "world": null
+  },
+  "post.contrast": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0.65,
+    "maximum": 1.5,
+    "unit": "factor",
+    "recommended": [
+      0.803,
+      1.347
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "MorphB.w",
+    "description": "Tone exponent",
+    "world": null
+  },
+  "post.saturation": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0,
+    "maximum": 2,
+    "unit": "factor",
+    "recommended": [
+      0.36,
+      1.64
+    ],
+    "keyframe": true,
+    "music": true,
+    "interpolation": "scalar",
+    "slot": "MorphC.w",
+    "description": "Display chroma",
+    "world": null
+  },
+  "post.highlights": {
+    "type": "number",
+    "default": 1,
+    "minimum": 0.45,
+    "maximum": 1.75,
+    "unit": "factor",
+    "recommended": [
+      0.684,
+      1.516
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "MorphD.w",
+    "description": "Highlight gain",
+    "world": null
+  },
+  "post.temperature": {
+    "type": "number",
+    "default": 0,
+    "minimum": -1,
+    "maximum": 1,
+    "unit": "factor",
+    "recommended": [
+      -0.64,
+      0.64
+    ],
+    "keyframe": true,
+    "music": false,
+    "interpolation": "scalar",
+    "slot": "MorphE.w",
+    "description": "Warm versus cool balance",
+    "world": null
+  }
+}

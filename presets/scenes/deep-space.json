@@ -1,0 +1,37 @@
+{
+  "scene": {
+    "sky": {
+      "brightness": 0.36,
+      "stars": 3.7,
+      "nebula": 4.75,
+      "nebula_tint": [
+        1.36,
+        1.04,
+        1.72
+      ]
+    },
+    "moon": {
+      "visibility": 0
+    },
+    "atmosphere": {
+      "density": 0.56
+    },
+    "aurora": {
+      "intensity": 0.19,
+      "coverage": 0.42,
+      "width": 1.25,
+      "distance": 1.42,
+      "color": [
+        1.16,
+        0.54,
+        1.54
+      ],
+      "flow_speed": 0.3
+    },
+    "ocean": {
+      "reflection_strength": 0.53,
+      "wave_speed": 0.58
+    }
+  },
+  "response": "subtle"
+}

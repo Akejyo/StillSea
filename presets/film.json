@@ -1,0 +1,90 @@
+{
+  "layouts": [
+    "Title-B",
+    "Playlist-B",
+    "Album-C",
+    "Ending-End-A",
+    "Credits"
+  ],
+  "strength": 0.74,
+  "meteors": false,
+  "ambient": false,
+  "fps": 24,
+  "rate": 48000,
+  "segment_seconds": 180,
+  "audio_bitrate": "320k",
+  "full": {
+    "width": 3840,
+    "profile": "main10"
+  },
+  "review": {
+    "width": 1920,
+    "profile": "compat"
+  },
+  "encoders": {
+    "main10": {
+      "codec": "hevc_nvenc",
+      "bits": 10,
+      "profile": "main10",
+      "preset": "p6",
+      "cq": 16,
+      "tag": "hvc1",
+      "lookahead": 16
+    },
+    "compat": {
+      "codec": "h264_nvenc",
+      "bits": 8,
+      "profile": "high",
+      "preset": "p5",
+      "cq": 15,
+      "tag": "avc1",
+      "lookahead": 12
+    }
+  },
+  "intro": 40,
+  "outro": 30,
+  "world_in": [
+    0,
+    4
+  ],
+  "title_cue": [
+    4,
+    8,
+    12,
+    16
+  ],
+  "playlist_cue": [
+    16,
+    19,
+    34,
+    37
+  ],
+  "row_first": 17.2,
+  "row_delay": 0.58,
+  "row_rise": 2.74,
+  "album_leads": [
+    3,
+    2,
+    1
+  ],
+  "album_out": [
+    10,
+    15
+  ],
+  "end_cue": [
+    15,
+    17.6,
+    19.4,
+    22
+  ],
+  "black": [
+    22,
+    25
+  ],
+  "credit_cue": [
+    25,
+    26.5,
+    28.3,
+    30
+  ]
+}

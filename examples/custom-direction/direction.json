@@ -1,0 +1,39 @@
+{
+  "seed": 42,
+  "keyframes": [
+    {
+      "at": {
+        "seconds": 0
+      },
+      "values": {
+        "aurora.flow_speed": 0.44,
+        "post.exposure": 0
+      }
+    },
+    {
+      "at": {
+        "track": "drift",
+        "progress": 0.5
+      },
+      "values": {
+        "aurora.flow_speed": 1.35,
+        "aurora.color": [
+          1.1,
+          0.89,
+          1.85
+        ]
+      }
+    },
+    {
+      "at": {
+        "track": "drift",
+        "from_end": 2
+      },
+      "values": {
+        "aurora.flow_speed": 0.4,
+        "post.exposure": 0.24,
+        "moon.visibility": 0.32
+      }
+    }
+  ]
+}

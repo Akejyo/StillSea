@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "lookahead_ms": [
+    50,
+    250,
+    1000,
+    3000,
+    10000
+  ],
+  "blend_seconds": 4,
+  "seed": 42
+}

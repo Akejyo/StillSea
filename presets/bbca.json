@@ -1,0 +1,281 @@
+{
+  "Reference": [
+    1920,
+    1080
+  ],
+  "Output": [
+    3840,
+    2160
+  ],
+  "Supersample": 4,
+  "Text": {},
+  "Fonts": {
+    "jp": {
+      "FontFamily": "Shippori Mincho",
+      "File": "shipporimincho-ShipporiMincho-Regular.ttf",
+      "FontWeight": 400,
+      "Index": 0,
+      "Italic": false,
+      "System": false
+    },
+    "roman": {
+      "FontFamily": "EB Garamond",
+      "File": "ebgaramond-EBGaramond.ttf",
+      "FontWeight": 400,
+      "Index": 0,
+      "Italic": false,
+      "System": false
+    },
+    "italic": {
+      "FontFamily": "EB Garamond Italic",
+      "File": "ebgaramond-EBGaramond-Italic.ttf",
+      "FontWeight": 400,
+      "Index": 0,
+      "Italic": true,
+      "System": false
+    },
+    "sans": {
+      "FontFamily": "Gill Sans MT",
+      "File": "GIL_____.TTF",
+      "FontWeight": 400,
+      "Index": 0,
+      "Italic": false,
+      "System": true
+    },
+    "gothic": {
+      "FontFamily": "Yu Gothic",
+      "File": "YuGothR.ttc",
+      "FontWeight": 400,
+      "Index": 0,
+      "Italic": false,
+      "System": true
+    }
+  },
+  "Palettes": {
+    "Night": {
+      "primary": "#E5E6E9",
+      "secondary": "#BFC8D1",
+      "quiet": "#99A8BA",
+      "number": "#E1E5E9"
+    },
+    "Morning": {
+      "primary": "#100F1A",
+      "secondary": "#1D1721",
+      "quiet": "#3C3038",
+      "number": "#E9E4E3"
+    },
+    "Day": {
+      "primary": "#13111B",
+      "secondary": "#342A36",
+      "quiet": "#302932",
+      "number": "#EAE6E5"
+    }
+  },
+  "Title": {
+    "B": {
+      "Name": "Japanese Editorial",
+      "Position": [
+        1080,
+        389
+      ],
+      "Elements": {
+        "title": {
+          "FontFamily": "jp",
+          "FontSize": 49,
+          "LetterSpacing": 0.44,
+          "TextColor": "primary",
+          "Alignment": "center",
+          "Vertical": true
+        },
+        "subtitle": {
+          "FontFamily": "roman",
+          "FontSize": 17,
+          "LetterSpacing": 0.115,
+          "TextColor": "secondary",
+          "Alignment": "center"
+        }
+      },
+      "BackgroundExposure": -0.1,
+      "ElementSpacing": [
+        285
+      ]
+    }
+  },
+  "Playlist": {
+    "B": {
+      "Name": "Record Sleeve",
+      "Position": [
+        462,
+        245
+      ],
+      "Elements": {
+        "heading": {
+          "FontFamily": "jp",
+          "FontSize": 32,
+          "LetterSpacing": 0.18,
+          "TextColor": "primary",
+          "Alignment": "left"
+        },
+        "subtitle": {
+          "FontFamily": "italic",
+          "FontSize": 22,
+          "LetterSpacing": 0.02,
+          "TextColor": "secondary",
+          "Alignment": "left"
+        },
+        "index": {
+          "FontFamily": "sans",
+          "FontSize": 14,
+          "LetterSpacing": 0.23,
+          "TextColor": "quiet",
+          "Alignment": "left"
+        },
+        "number": {
+          "FontFamily": "sans",
+          "FontSize": 14,
+          "LetterSpacing": 0.12,
+          "TextColor": "quiet",
+          "Alignment": "left"
+        },
+        "title": {
+          "FontFamily": "roman",
+          "FontSize": 25,
+          "LetterSpacing": 0.025,
+          "TextColor": "primary",
+          "Alignment": "left",
+          "Japanese": "jp",
+          "JPSize": 21
+        },
+        "artist": {
+          "FontFamily": "sans",
+          "FontSize": 17,
+          "LetterSpacing": 0.035,
+          "TextColor": "secondary",
+          "Alignment": "left",
+          "Japanese": "gothic",
+          "JPSize": 15
+        },
+        "duration": {
+          "FontFamily": "roman",
+          "FontSize": 18,
+          "LetterSpacing": 0.065,
+          "TextColor": "secondary",
+          "Alignment": "right"
+        }
+      },
+      "BackgroundExposure": -0.22,
+      "Columns": [
+        431,
+        492,
+        993
+      ],
+      "LineSpacing": 80,
+      "ElementSpacing": [
+        53,
+        591,
+        0,
+        31
+      ]
+    }
+  },
+  "AlbumExposure": {
+    "01": -0.14,
+    "02": -0.34,
+    "03": -0.73,
+    "04": -1.02,
+    "05": -0.75,
+    "06": -0.35,
+    "07": -0.08,
+    "08": -0.12
+  },
+  "Album": {
+    "C": {
+      "Name": "Gallery",
+      "Position": [
+        960,
+        465
+      ],
+      "Elements": {
+        "number": {
+          "FontFamily": "sans",
+          "FontSize": 14,
+          "LetterSpacing": 0.11,
+          "TextColor": "secondary",
+          "Alignment": "right"
+        },
+        "title": {
+          "FontFamily": "roman",
+          "FontSize": 30,
+          "LetterSpacing": 0.018,
+          "TextColor": "primary",
+          "Alignment": "left",
+          "Japanese": "jp",
+          "JPSize": 27
+        },
+        "artist": {
+          "FontFamily": "sans",
+          "FontSize": 18,
+          "LetterSpacing": 0.02,
+          "TextColor": "secondary",
+          "Alignment": "left",
+          "Japanese": "gothic",
+          "JPSize": 17
+        },
+        "album": {
+          "FontFamily": "italic",
+          "FontSize": 18,
+          "LetterSpacing": 0.035,
+          "TextColor": "quiet",
+          "Alignment": "left",
+          "Japanese": "jp",
+          "JPSize": 16
+        }
+      },
+      "BackgroundExposure": 0,
+      "CoverSize": 0.33,
+      "ElementSpacing": [
+        41,
+        39,
+        32
+      ],
+      "MorningShift": -42,
+      "NumberFormat": "{id}"
+    }
+  },
+  "Ending": {
+    "A": {
+      "Name": "A",
+      "Position": [
+        960,
+        540
+      ],
+      "Elements": {
+        "title": {
+          "FontFamily": "jp",
+          "FontSize": 42,
+          "LetterSpacing": 0.26,
+          "TextColor": "primary",
+          "Alignment": "center"
+        }
+      },
+      "BackgroundExposure": 0
+    }
+  },
+  "Credits": {
+    "Name": "Colophon",
+    "Position": [
+      960,
+      540
+    ],
+    "Elements": {
+      "credit": {
+        "FontFamily": "roman",
+        "FontSize": 23,
+        "LetterSpacing": 0.05,
+        "TextColor": "secondary",
+        "Alignment": "center"
+      }
+    },
+    "BackgroundExposure": 0
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "version": "3C.1",
+  "inputs": {
+    "fonttools-4.62.1-cp314-cp314-win_amd64.whl": {
+      "url": "https://files.pythonhosted.org/packages/6b/67/74b070029043186b5dd13462c958cb7c7f811be0d2e634309d9a1ffb1505/fonttools-4.62.1-cp314-cp314-win_amd64.whl",
+      "sha256": "1eecc128c86c552fb963fe846ca4e011b1be053728f798185a1687502f6d398e",
+      "source": "https://files.pythonhosted.org/packages/9a/08/7012b00a9a5874311b639c3920270c36ee0c445b69d9989a85e5c92ebcb0/fonttools-4.62.1.tar.gz",
+      "source_sha256": "e54c75fd6041f1122476776880f7c3c3295ffa31962dc6ebe2543c00dca58b5d"
+    },
+    "numpy-2.4.4-cp314-cp314-win_amd64.whl": {
+      "url": "https://files.pythonhosted.org/packages/fa/22/4cc31a62a6c7b74a8730e31a4274c5dc80e005751e277a2ce38e675e4923/numpy-2.4.4-cp314-cp314-win_amd64.whl",
+      "sha256": "715d1c092715954784bc79e1174fc2a90093dc4dc84ea15eb14dad8abdcdeb74",
+      "source": "https://files.pythonhosted.org/packages/d7/9f/b8cef5bffa569759033adda9481211426f12f53299629b410340795c2514/numpy-2.4.4.tar.gz",
+      "source_sha256": "2d390634c5182175533585cc89f3608a4682ccb173cc9bb940b2881c8d6f8fa0"
+    },
+    "pillow-12.2.0-cp314-cp314-win_amd64.whl": {
+      "url": "https://files.pythonhosted.org/packages/cd/8b/601e6566b957ca50e28725cb6c355c59c2c8609751efbecd980db44e0349/pillow-12.2.0-cp314-cp314-win_amd64.whl",
+      "sha256": "4e6c62e9d237e9b65fac06857d511e90d8461a32adcc1b9065ea0c0fa3a28150",
+      "source": "https://files.pythonhosted.org/packages/8c/21/c2bcdd5906101a30244eaffc1b6e6ce71a31bd0742a01eb89e660ebfac2d/pillow-12.2.0.tar.gz",
+      "source_sha256": "a830b1a40919539d07806aa58e1b114df53ddd43213d9c8b75847eee6c0182b5"
+    },
+    "psutil-7.2.2-cp37-abi3-win_amd64.whl": {
+      "url": "https://files.pythonhosted.org/packages/b4/90/e2159492b5426be0c1fef7acba807a03511f97c5f86b3caeda6ad92351a7/psutil-7.2.2-cp37-abi3-win_amd64.whl",
+      "sha256": "eb7e81434c8d223ec4a219b5fc1c47d0417b12be7ea866e24fb5ad6e84b3d988",
+      "source": "https://files.pythonhosted.org/packages/aa/c6/d1ddf4abb55e93cebc4f2ed8b5d6dbad109ecb8d63748dd2b20ab5e57ebe/psutil-7.2.2.tar.gz",
+      "source_sha256": "0746f5f8d406af344fd547f1c8daa5f5c33dbc293bb8d6a16d80b4bb88f59372"
+    },
+    "python-3.14.3-embed-amd64.zip": {
+      "url": "https://www.python.org/ftp/python/3.14.3/python-3.14.3-embed-amd64.zip",
+      "sha256": "ad4961a479dedbeb7c7d113253f8db1b1935586b73c27488712beec4f2c894e6"
+    },
+    "python-3.14.3-embed-amd64.zip.spdx.json": {
+      "url": "https://www.python.org/ftp/python/3.14.3/python-3.14.3-embed-amd64.zip.spdx.json",
+      "sha256": "a519c5bce7cf5977145b347065da807ecffd401039f209525a66d5f07fef5f19"
+    }
+  },
+  "external": {
+    "ffmpeg": {
+      "sha256": "d1e2a156261ecc675081943197a85f08f2868784a0af499171ede89353edad31",
+      "version": "ffmpeg version 8.1-full_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+      "bytes": 223360000
+    },
+    "ffprobe": {
+      "sha256": "70872c3ffbc43d0b2c570f9837f54d6e9a832f4ca25463e9735b6a3ec0621478",
+      "version": "ffprobe version 8.1-full_build-www.gyan.dev Copyright (c) 2007-2026 the FFmpeg developers",
+      "bytes": 223153664
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "gyan": "https://github.com/GyanD/codexffmpeg/releases/tag/8.1",
+  "winget": "https://raw.githubusercontent.com/microsoft/winget-pkgs/master/manifests/g/Gyan/FFmpeg/8.1/Gyan.FFmpeg.installer.yaml",
+  "public": {
+    "domain": "https://akejyo.github.io/StillSea/",
+    "repository": "https://github.com/Akejyo/StillSea",
+    "release": "https://github.com/Akejyo/StillSea/releases"
+  },
+  "local": {
+    "domain": "",
+    "repository": "#source",
+    "release": "#tools"
+  }
+}

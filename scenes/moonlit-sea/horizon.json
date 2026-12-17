@@ -1,0 +1,24 @@
+{
+  "fog_start_m": 14.0,
+  "night_extinction": 0.0025,
+  "morning_extinction": 0.015,
+  "elevation_deg": 4.2,
+  "normal_start_m": 18.0,
+  "normal_end_m": 105.0,
+  "f0": 0.0204,
+  "grazing_deg": 6.3,
+  "footprint_scale": 1.15,
+  "azimuth_deg": 16.0,
+  "width_deg": 11.5,
+  "height_deg": 4.6,
+  "sun_color": [
+    1.0,
+    0.465,
+    0.185
+  ],
+  "sun_power": 0.68,
+  "haze_sample_deg": 0.16,
+  "reflection_width": 1.47,
+  "reflection_gain": 1.19,
+  "ripple_filter": 1.0
+}

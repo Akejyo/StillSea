@@ -1,0 +1,33 @@
+{
+  "version": 2,
+  "title": "Night Tide",
+  "artist": "Example Studio",
+  "tracks": [
+    {
+      "file": "../minimal/Tides.wav",
+      "cover": "../minimal/Disc.png"
+    }
+  ],
+  "scene": "emerald-aurora",
+  "music_response": {
+    "strength": 0.75,
+    "mappings": [
+      {
+        "source": "bass",
+        "target": "ocean.reflection_strength",
+        "amount": 0.38,
+        "lookahead": 0.15,
+        "attack": 0.2,
+        "release": 2.5
+      },
+      {
+        "source": "long_energy",
+        "target": "aurora.intensity",
+        "amount": 0.24,
+        "lookahead": 4,
+        "attack": 3,
+        "release": 8
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "tracks": [
+    {
+      "file": "../minimal/Tides.wav",
+      "cover": "../minimal/Disc.png",
+      "id": "drift",
+      "title": "海の音",
+      "artist": "Example Studio"
+    }
+  ]
+}

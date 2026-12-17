@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "title": "Night Tide",
+  "artist": "Example Studio",
+  "playlist": "./playlist.json",
+  "scene": "./scene.json",
+  "direction": "./direction.json",
+  "music_response": "./music_response.json",
+  "typography": "./typography.json",
+  "output": "./output.json"
+}

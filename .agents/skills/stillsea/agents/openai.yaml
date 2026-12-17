@@ -1,0 +1,4 @@
+interface:
+  display_name: "StillSea"
+  short_description: "Create and revise local StillSea music films"
+  default_prompt: "Use $stillsea to storyboard my local playlist and show a 30-second Story preview."

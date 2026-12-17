@@ -1,0 +1,14 @@
+{
+  "preset": "silver-dream",
+  "moon": {
+    "visibility": 0.84
+  },
+  "aurora": {
+    "color": "#BFA9FF",
+    "width": 1.28
+  },
+  "ocean": {
+    "reflection_strength": 1.44,
+    "wave_speed": 0.79
+  }
+}
